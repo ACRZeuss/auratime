@@ -12,7 +12,19 @@
 
 Ubuntu 24.10 / 25.04 (**GNOME 47/48 Ayarlar → Dijital Denge / Ekran Süresi**) işlevinin Windows işletim sistemi için geliştirilmiş, sıfır harici bağımlılıklı, hafif ve modern masaüstü uygulaması.
 
+<br />
+
+<img src="assets/screenshot_dark.png" alt="AuraTime Ana Ekran — Koyu Tema" width="100%" />
+
 </div>
+
+---
+
+## 🖼️ Ekran Görüntüleri
+
+| Sınırlar, Mola Hatırlatıcıları ve Sistem Ayarları | Açık Tema (Ubuntu Yaru Light) |
+| :---: | :---: |
+| <img src="assets/screenshot_settings.png" alt="AuraTime Ayarlar ve Mola Hatırlatıcıları" width="100%" /> | <img src="assets/screenshot_light.png" alt="AuraTime Açık Tema" width="100%" /> |
 
 ---
 
@@ -75,12 +87,15 @@ Derlenen tek dosya çalıştırılabilir uygulama **`dist/AuraTime.exe`** konumu
 ## 📁 Proje Yapısı
 
 ```text
-ubuntu-screen-time/
+auratime/
 ├── assets/
 │   ├── auratime.ico          # Çok çözünürlüklü (16..256px) Windows uygulama ve tepsi ikonu
 │   ├── auratime_256.png      # Yüksek çözünürlüklü ana logo
 │   ├── auratime_64.png       # Görev çubuğu ikonu
-│   └── auratime_36.png       # Uygulama içi üst bar (HeaderBar) logosu
+│   ├── auratime_36.png       # Uygulama içi üst bar (HeaderBar) logosu
+│   ├── screenshot_dark.png   # Ana panel ekran görüntüsü (Koyu Tema)
+│   ├── screenshot_light.png  # Ana panel ekran görüntüsü (Açık Tema)
+│   └── screenshot_settings.png # Sınırlar, molalar ve sistem ayarları ekran görüntüsü
 ├── .github/workflows/
 │   └── release.yml           # Otomatik Windows .exe derleme ve GitHub Release iş akışı
 ├── main.py                   # Ana giriş noktası ve tekil örnek (single-instance) kontrolü
